@@ -2,6 +2,7 @@
 - 
 
 ---
-### Malesh's Divining Practice
-- Diviner **Malesh**.
+### High Spirits - Malesh's Divining Practice
+- Diviner **Malesh**, a firbolg.
 
+---

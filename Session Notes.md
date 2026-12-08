@@ -1,9 +1,24 @@
 
-Qyestions:
-- What is the name of my Village?
-
-## Session 23: 
+## Session 24: 
 - 
+
+## Session 23: 07.12.2026
+- **Malesh** owns the *High Spirits* divination shop.
+    - He is a Firbolg with dreadlocks.
+    - He shows *Fein* three visions:
+        1. *Fein*, *Magnus* and *Scale* enter together in a cave in the north of Elphynn.
+        2. *Fein* stands before a burning church somewhere in the dark.
+        3. *Fein* is on his knees before the throne of the drow queen while people gather around him.
+- **Michael** is a jewel merchant from *Vaarstead*.
+    - His wife **Maria** found a jewel (diamonds, emeralds and rubies) mine on their land next to *Vaarstead* one year ago.
+    - They have a newborn son named **Timmy**.
+    - 💎Diamond [350 GP] as a reward for helping him. + a Pouch
+    - He was on his way yo a merchant meeting in Revak.
+    - He gave **Fein** his adress and business card.
+    - ❗Tell **Emma Everfrost** that **Michael** has jewel to sell and not many clients to sell them to.
+- 🔹Goar Herder Set: Cloak, Hat, Staff - magic, unidentified.
+- *The One's Garden*
+    - **Spider Lily** the dryad.
 
 ## Session 22: 26.10.2026
 - **Bari Torto** is a Tortle merchant and he is 240 years old.
@@ -42,7 +57,7 @@ Qyestions:
 - **Sierra** tells me of a prophecy my mother told to him:
     - "A child born from a raven and a spider will lead the underdark to prosperity."
     - **Sierra** tells me my parents went north.
-    - **Sierra** tells me I should ❗Find **Maledh** the diviner in the city of *Revak* in *Northundra*.
+    - **Sierra** tells me I should ❗Find **Malesh** the diviner in the city of *Revak* in *Northundra*.
     - ❗Find the 🔹Spring Crystal that will hide me in the *Underdark*.
 - My father changed his allegiance from the **Raven Queen** to **Lathander** because she would not hide him when he fled with my mother.
     - My father was a raven of the **Shadow Queen**, an enforcer of her will.
